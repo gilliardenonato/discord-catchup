@@ -1,0 +1,20 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "discord-catchup",
+  "outputfilename": "discord-catchup",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "Gilliarde Nonato",
+    "email": ""
+  },
+  "info": {
+    "companyName": "Discord Catchup",
+    "productName": "Discord Catchup",
+    "productVersion": "0.1.0",
+    "copyright": "Copyright (c) 2026 Gilliarde Nonato",
+    "comments": "Monitora menções no Discord e resume o que você perdeu"
+  }
+}

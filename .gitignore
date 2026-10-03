@@ -1,0 +1,33 @@
+# Segredos / config local
+.env
+
+# Banco local (dado pessoal, nunca deve ir pro repositório)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Notas/arquivos internos de trabalho com IA (Claude), não são documentação do projeto
+MEMORY.md
+.claude/
+
+# Build outputs
+/bin/
+/dist/
+*.exe
+build/bin/
+
+# Go
+/vendor/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+# Gerado automaticamente por `wails dev`/`wails build` — não precisa versionar
+frontend/wailsjs/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
